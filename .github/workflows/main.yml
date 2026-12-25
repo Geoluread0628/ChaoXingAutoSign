@@ -34,11 +34,11 @@ jobs:
       - name: Run a multi-line script
         env:
           USERNAME: ${{ secrets.USERNAME }}
-          PASSWORD: ${{ secrets.PASSWORD }}
+          PASSWORD: ${{ secrets.CRC525925 }}
           SENDKEY: ${{ secrets.SENDKEY }}
           TGCHATID: ${{ secrets.TGCHATID }}
           BOTTOKEN: ${{ secrets.BOTTOKEN }}
-          ADDRESS: ${{ secrets.ADDRESS }}
+          ADDRESS: ${{ secrets.120.227502,31.577119 }}
         run: |
           pip install lxml
           python ./AutoSign.py
